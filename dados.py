@@ -11,6 +11,8 @@ DIMENSOES = {
     "uf": "UF",
     "modelo": "Modelo de projeto",
     "esfera": "Esfera do proponente",
+    "ano": "Ano da proposta",
+    "ano_contrato": "Ano do contrato de obra",
 }
 
 # Posição de cada UF no mapa em mosaico (coluna, linha)
